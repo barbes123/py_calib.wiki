@@ -1,12 +1,24 @@
-#EliadeSelector repository
-https://github.com/barbes123/EliadeSorting
+# EliadeSelector repository
 
-(to update to the latest verion go to EliadeSorting and git pull)
+    https://github.com/barbes123/EliadeSorting
 
-#LUTs respositories for ELIFANT/ELIGANT-TN/ELIADE
-https://github.com/barbes123/onlineAnalysis.git 
-https://github.com/barbes123/onlineEligant.git
-https://github.com/barbes123/onlineEliade.git
+(to update to the latest version go to EliadeSorting and _git pull_)
+
+# LUTs repositories
+
+ELIADE
+
+    https://github.com/barbes123/onlineEliade.git
+
+ELIFANT
+
+    https://github.com/barbes123/onlineAnalysis.git 
+
+ELIGANT-TN 
+
+    https://github.com/barbes123/onlineEligant.git
+
+
 
 
 # initial EliadeSorting
