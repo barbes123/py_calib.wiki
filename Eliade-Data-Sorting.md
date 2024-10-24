@@ -42,9 +42,8 @@ Compile the libraries in ~/EliadeSorting/lib
 
 where X is version of g++, default 17)
 
-Compile DelilaSelectorEliade.C 
-
-    root
+Compile DelilaSelectorEliade.C in root shell
+    
     .L DelilaSelectorEliade.C+
 
 # Data folder structure:
