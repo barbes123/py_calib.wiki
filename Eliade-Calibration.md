@@ -95,14 +95,50 @@ Open tmp_ES_X_log.json file with any editor, check if the file is updated (you s
 
 **IMPORTANT: RESPECT ALL THE SINTAXIS OF JSON STRUCTURE **
 
-## 2. Update look up tables. 
+## 2. Converting TH2F to ASCII:
 
-Go one folder up (to py_calib) and update the sybmolinc links in the **py_calib** folder:
+Navigate to the selector files
 
+    /eliadedisks/sX/selector_name
+
+In the root environment run:
+
+    hconverter("selected_run_140_0_eliadeS7.root")
+
+Go to the selected_run_139_999_eliadeS7 folder
+
+    cd selected_run_139_999_eliadeS7
+
+Copy python script to this folder:
+
+    cp -p /data10/live/IT/py_calib/tools/prep_py_calib.py .
+
+Edit it and insert the correct LUTs:
+
+    ELIADE_LUT_source = 'LUT_ELIADE_S4_CL35_60Co.json'
+    LUT_RECALL_source = 'LUT_RECALL_S4_RUN52.json'
+
+and change the server ID:
+
+    server = X
+
+Run the script:
+
+    ./prep_py_calib.py 
+
+Check in the symbolic links: 
+     
+      _~/py_calib/_
+
+If the links are not okay or script fails updates links manually:
+
+    cd ~/py_calib/json/
     ln -s ~/onlineEliade/LookUpTables/s5/LUT_ELIADE_S1_CL34_60Co.json LUT_ELIADE.json
     ln -s ~/onlineEliade/LookUpTables/s5/LUT_RECALL_S4_RUN52.json LUT_ELIADE.json
 
-Alternatively, you can use **prep_py_calib.py** from the **tools**, copy it to the *.spe files location and modify by specifying the correct LUTS and the **server number**.
+Comment: to unlink use:
+
+    unlink LUT_RECALL.json
 
 (_Observation 1:_ You link the Lut with with a file that is used for similar calibration, i.e if it was used before for 60Co, you can use it for other 60Co experiments. Always check to see if the parameters match with your data
 
