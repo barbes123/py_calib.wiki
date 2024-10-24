@@ -6,24 +6,32 @@
 
 # LUTs repositories
 
-ELIADE
+## ELIADE
 
     https://github.com/barbes123/onlineEliade.git
 
-ELIFANT
+## ELIFANT
 
     https://github.com/barbes123/onlineAnalysis.git 
 
-ELIGANT-TN 
+## ELIGANT-TN 
 
     https://github.com/barbes123/onlineEligant.git
 
 
 
 
-# initial EliadeSorting
-- git clone https://github.com/barbes123/EliadeSorting (preferably in home directory)
-- Install nlohmann to alow json support: sudo apt install nlohmann-json3-dev 
+# Intallation of EliadeSorting
+
+in the _home_ directory
+
+    git clone https://github.com/barbes123/EliadeSorting 
+
+Install nlohmann to alow json support
+
+    sudo apt install nlohmann-json3-dev 
+
+
 - Add environmental variable: export ELIADE_LUT="$HOME/EliadeSorting" (to .bashrc)
 - Compile the libraries in ~/EliadeSorting/lib (./setup.sh X where X is version of g++, default 17)
 - To compile DelilaSelectorEliade.C (in root shell, .L DelilaSelectorEliade.C+)
