@@ -43,6 +43,8 @@ In order to check if the data is saved, enter the path from above on Terminal (s
 # DATA SORTING
 
 
+[[DATA SORTING|Eliade Data Sorting]]
+
 # CALIBRATION
 
 ## 1. Update the database (json) with new run enrties. 
