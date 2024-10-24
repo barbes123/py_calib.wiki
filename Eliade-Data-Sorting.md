@@ -32,9 +32,20 @@ Install nlohmann to alow json support
     sudo apt install nlohmann-json3-dev 
 
 
-- Add environmental variable: export ELIADE_LUT="$HOME/EliadeSorting" (to .bashrc)
-- Compile the libraries in ~/EliadeSorting/lib (./setup.sh X where X is version of g++, default 17)
-- To compile DelilaSelectorEliade.C (in root shell, .L DelilaSelectorEliade.C+)
+Add environmental variable (to .bashrc): 
+
+    export ELIADE_LUT="$HOME/EliadeSorting" 
+
+Compile the libraries in ~/EliadeSorting/lib 
+
+    ./setup.sh X 
+
+where X is version of g++, default 17)
+
+Compile DelilaSelectorEliade.C 
+
+    root
+    .L DelilaSelectorEliade.C+
 
 # Data folder structure:
 /exp1/root_files 		[for raw root  files]
