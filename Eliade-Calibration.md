@@ -4,6 +4,8 @@ by Dmitry Testov (2024)
 
 
 # DATA ACQUISITION
+
+## Global Mode
   
 1. Enable the DAQ on the server (s1-...s9)
 - Connect to the server: 
@@ -39,6 +41,15 @@ i.e: Wait 10-15 mins so that enough data is taken then press Stop. Close the ser
 Mention: if you see that you are operating on S5, close the terminal and open a new one (you don't want your line to look like this eliade@eiadeS5, so when you open a new terminal, it will directly send you to the machine that you are using i.e eliade@eliade1 or eliade@eliade2).
 
 In order to check if the data is saved, enter the path from above on Terminal (s5 corresponds to the server that we used earlier, so replace 5 with the corresponding number of the server). When you stopped the measurement, on the right side of the STOP button says "next measurement is 146..." (or something similar, I didn't check to take it word by word) which means that your measurement is 145 and you should look for the ROOT file with number 145.
+
+## Local Mode
+
+
+
+- Stop DAQ in a browser got to the controller  http://172.18.4.13X/controller/ and press STOP (X is the server ID from 1 to 8)
+- Fill in the elog 
+
+
 
 # DATA SORTING
 
