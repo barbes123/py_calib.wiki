@@ -64,14 +64,23 @@ IsEliade        0        1
 #coinc_name coinc_id gate_ps
 #------------------------------------
 #hpge_hpge 	11 	100000    [coinc HPGe vs HPGe, 11 - coincID and 100000 - coinc gate in ps, in our case 100 ns]
+
 #hpge_seg 	12 	100000 
+
 #hpge_bgo  	15 	20000     [anti-coinc HPGe vs ACS, 15 - coincID and 20000 - coinc gate in ps, in our case 20 ns]
+
 #labr_labr 	33 	4000      [coinc LaBr vs LaBr, 33 - coincID and 4000 - coinc gate in ps, in our case 100 ns]
+
 #labr_bgo  	35 	40000     [anti-coinc LaBr vs ACS, 35 - coincID and 40000 - coinc gate in ps, in our case 40 ns]
+
 #dee		177     1.5e5       [coinc de-e 177 - coincID and 1.5e5 - coinc gate in ps, in our case 150 ns]
+
 #labr_hpge 	13 	1.5e5     [coinc HPPGe vs LaBr, 13 - coincID and 1.5e5 - coinc gate in ps, in our case 150 ns]
+
 #labr_elissa 	37 	1.5e5   [coinc de-e vs LaBr, 37 - coincID and 1.5e5 - coinc gate in ps, in our case 150 ns]
+
 #labr_elissa 	17 	1.5e5   [coinc de-e vs HPGe, 17 - coincID and 1.5e5 - coinc gate in ps, in our case 150 ns]
+
 #------------------------------------
 #builder_parameters index value_ps
 #------------------------------------
@@ -101,3 +110,31 @@ det_present 9997 3 99
 AB_distance     2000    10000
 addback_tree    2001    0
 #------------------------------------
+
+## Starting Analysis
+
+ssh to the analysis machine
+
+navigate to the raw data folder:   
+
+    cd /eliadedisks/sX/root_files
+
+merge all the versions for the need runs
+
+     ./merge_raw.sh 139 139
+
+The results is a file run139_999_eliadeS7.root, '999' stand for the merged version
+
+navigate to your analysis folder:
+
+    cd /eliadedisks/sX/selector_ _name_
+
+Check _run_me_s7_cl33.sh_ to have correct LUTs associated, edited if needed. The LUTs are saved in: <pre>~/onlineEliade/LookUpTables/</pre>
+
+run to check the sorting and the LUTs:
+
+    ./run_me_s7_cl33.sh 139 
+
+you will get this file a a result selected_run_139_0_eliadeS7.root
+
+
