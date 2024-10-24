@@ -67,34 +67,33 @@ Mention: You can open the folder one by one if you want to see what's in them
 
 Start the program get_web_json.py to start updating the list
 
-    ~/py_calib/json/GetRunTable ./get_web_json.py
+   ./get_web_json.py
 
-Check if the update was done by accessint the data folder from GetRunTable
+You will see something like that
+
+    Requesting ES 1
+    validated http://172.18.4.156:8081/ELIADE/GetAllRunList/ES1
+    /data10/live/IT/py_calib/json/GetRunTable/data/tmp_ES_1_log.json
+
+
+Check if the update was done by accessing the data folder 
 
     cd ~/py_calib/json/GetRunTable/data
 
-Check the file of you server to see if it updated (in this case, the file that has ES_5 and we should look for the last update to be 145)
 
-    ~/py_calib/json/GetRunTable/data less tmp_ES_5_log.json
-    
-(Exit the file by pressing q)
-
-Go back to the database via the json folder
-
-    cd ~/py_calib/json
-
-Copy manually (hopefully the script will be ready soon by someone) new entries from  GetRunTable/data/tmp_ES_5_log.json to run_table_S5.json. Check the time start/stop and the source fields. Example:
-
+Open tmp_ES_X_log.json file with any editor, check if the file is updated (you should see the latest run), correct it if needed:
 
     {
-        "runNumber": 154,
-        "start": "2024-10-08 12:02:52",
-        "stop": "2024-10-09 17:12:12",
-        "expName": "ES2",
+        "runNumber": 139,
+        "start": "2024-10-23 11:12:52",
+        "stop": "2024-10-24 11:42:00",
+        "expName": "ES7",
         "comment": "",
-        "source": "BG",
-        "distance": ""
-    }
+        "source": "60Co",
+        "distance": "99"
+    },
+
+**IMPORTANT: RESPECT ALL THE SINTAXIS OF JSON STRUCTURE **
 
 ## 2. Update look up tables. 
 
