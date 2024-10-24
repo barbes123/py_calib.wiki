@@ -136,7 +136,7 @@ The results is a file run139_999_eliadeS7.root, '999' stand for the merged versi
 
 navigate to your analysis folder:
 
-    cd /eliadedisks/sX/selector_ _name_
+    cd /eliadedisks/sX/selector_name
 
 Check _run_me_s7_cl33.sh_ to have correct LUTs associated, edited if needed. The LUTs are saved in: <pre>~/onlineEliade/LookUpTables/</pre>
 
